@@ -93,8 +93,11 @@ Ehsan Hussain
 
 Developed as an educational project exploring practical applications of Artificial Intelligence, Computer Vision, and Python programming.
 
-Copyright
 
 Copyright © 2026 Ehsan Hussain. All rights reserved.
 
-Third-party libraries remain subject to their respective licenses.
+This project is available for personal, non-commercial educational use under the Educational Use License.
+
+Commercial use and redistribution require prior written permission from the author.
+
+See the "LICENSE" (LICENSE) file for full terms.
