@@ -71,7 +71,34 @@ pip install -r requirements.txt
 
 Run the application:
 
+Gesture Calibration and Template Setup
+
+For better recognition accuracy, it is recommended to record your own reference hand gestures before running the application.
+
+Run:
+
+python save_templates.py
+
+Position your hand in front of the camera and press the corresponding key to record each gesture:
+
+- 1: WATER
+- 2: HELP
+- 3: STOP
+- Q: Exit
+
+The recorded hand landmark coordinates will be saved in "templates.json".
+
+The GOODBYE gesture does not require a reference template because it is recognized dynamically using a Finite state Machine
+
+Run the Application
+
+After recording the reference gestures, run:
+
 python sign_to_speech.py
+
+Perform the supported gestures in front of the camera. Once a gesture is successfully recognized, the corresponding Arabic audio will be played.
+
+Press Q to exit the application.
 
 Project Limitations
 
